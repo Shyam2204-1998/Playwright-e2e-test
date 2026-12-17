@@ -1,1 +1,1 @@
-npx playwright test --project=chromium --headed
+call npx playwright test --project=chromium --headed
